@@ -103,7 +103,7 @@ function App() {
     try {
 
       const response = await axios.post(
-        "/api/chat",
+         "/.netlify/functions/chat",
         {
           message: prompt,
         }
@@ -271,7 +271,7 @@ function App() {
 
         const response =
           await axios.post(
-            "/api/chat",
+            "/.netlify/functions/chat",
             {
               message: transcript,
             }
@@ -350,7 +350,7 @@ function App() {
     setLoading(true);
 
     try {
-      const response = await axios.post("/api/chat", {
+      const response = await axios.post("/.netlify/functions/chat", {
         message: message,
       });
 
