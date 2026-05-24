@@ -434,6 +434,7 @@ body {
   .main-container {
     flex-direction: column;
     margin-top: 70px;
+   
     padding: 15px;
   }
 
@@ -485,144 +486,6 @@ body {
     padding-bottom: 20px;
   }
 }
-
-/* MOBILE PHONES */
-
-@media (max-width: 600px) {
-
-  .navbar {
-    height: 60px;
-    padding: 0 15px;
-  }
-
-  .logo {
-    font-size: 16px;
-  }
-
-  .nav-right {
-    font-size: 12px;
-  }
-
-  .main-container {
-    padding: 10px;
-    gap: 15px;
-  }
-
-  .sidebar {
-    padding: 18px;
-    border-radius: 20px;
-  }
-
-  .sidebar h2 {
-    font-size: 22px;
-  }
-
-  .sidebar button {
-    padding: 14px;
-    font-size: 14px;
-  }
-
-  .analytics-card p {
-    font-size: 24px;
-  }
-
-  .chat-container {
-    height: 78vh;
-    border-radius: 20px;
-  }
-
-  .header {
-    padding: 16px;
-  }
-
-  .header h1 {
-    font-size: 20px;
-  }
-
-  .header-icon {
-    font-size: 30px;
-  }
-
-  .chat-box {
-    padding: 15px;
-  }
-
-  .message {
-    gap: 8px;
-  }
-
-  .icon {
-    width: 34px;
-    height: 34px;
-    min-width: 34px;
-  }
-
-  .text {
-    padding: 12px;
-    font-size: 13px;
-    max-width: 92%;
-  }
-
-  .input-area {
-    gap: 8px;
-    padding: 10px;
-  }
-
-  .input-area input {
-    font-size: 13px;
-    padding: 10px;
-  }
-
-  .input-area button,
-  .mic-btn {
-    padding: 10px 14px;
-    font-size: 13px;
-  }
-
-  .login-box {
-    width: 92%;
-    padding: 30px 20px;
-  }
-
-  .login-box h1 {
-    font-size: 24px;
-  }
-
-  .welcome h2 {
-    font-size: 28px;
-  }
-
-  .welcome p {
-    font-size: 15px;
-  }
-
-  .footer {
-    font-size: 13px;
-  }
-
-  .footer {
-  padding: 15px 10px;
-background-color: #111827;
-  font-size: 12px;
-
-  text-align: center;
-
-  line-height: 1.6;
-}
-
-.footer p {
-  font-size: 14px;
-}
-
-.footer span {
-  display: block;
-
-  font-size: 12px;
-
-  margin-top: 4px;
-}
-}
-
 
 .appointment-section {
   margin-top: 40px;
@@ -950,3 +813,150 @@ background-color: #111827;
     width: 100%;
   }
 }
+
+
+/* MOBILE PHONES */
+
+@media (max-width: 600px) {
+
+  .navbar {
+    height: 60px;
+    padding: 5px 5px;
+  }
+
+  .logo {
+    font-size: 14px;
+    padding: 0;
+  }
+
+  .nav-right {
+    font-size: 12px;
+  }
+
+  .main-container {
+    padding: 10px;
+    gap: 15px;
+  }
+
+  .sidebar {
+    padding: 18px;
+    border-radius: 20px;
+  }
+
+  .sidebar h2 {
+    font-size: 22px;
+  }
+
+  .sidebar button {
+    padding: 14px;
+    font-size: 14px;
+  }
+
+  .analytics-card p {
+    font-size: 24px;
+  }
+
+  .chat-container {
+    height: 78vh;
+    border-radius: 20px;
+  }
+
+  .header {
+    padding: 16px;
+  }
+
+  .header h1 {
+    font-size: 16px;
+  }
+
+  .header-icon {
+    font-size: 40px;
+  }
+
+  .chat-box {
+    padding: 15px;
+  }
+
+  .message {
+    gap: 8px;
+  }
+
+  .icon {
+    width: 34px;
+    height: 34px;
+    min-width: 34px;
+  }
+
+  .text {
+    padding: 12px;
+    font-size: 13px;
+    max-width: 92%;
+  }
+
+  .input-area {
+    gap: 8px;
+    padding: 10px;
+  }
+
+  .input-area input {
+    font-size: 13px;
+    padding: 10px;
+  }
+
+  .input-area button
+ {
+   margin: 0;
+    padding: 10px 14px;
+    font-size: 13px;
+  }
+
+  .mic-btn {
+    /* padding: 10px 14px; */
+    margin: 0;
+    font-size: 13px;
+  }
+
+  .login-box {
+    width: 92%;
+    padding: 30px 20px;
+  }
+
+  .login-box h1 {
+    font-size: 24px;
+  }
+
+  .welcome h2 {
+    font-size: 28px;
+  }
+
+  .welcome p {
+    font-size: 15px;
+  }
+
+  .footer {
+    font-size: 13px;
+  }
+
+  .footer {
+  padding: 15px 10px;
+background-color: #111827;
+  font-size: 12px;
+
+  text-align: center;
+
+  line-height: 1.6;
+}
+
+.footer p {
+  font-size: 14px;
+}
+
+.footer span {
+  display: block;
+
+  font-size: 12px;
+
+  margin-top: 4px;
+}
+}
+
